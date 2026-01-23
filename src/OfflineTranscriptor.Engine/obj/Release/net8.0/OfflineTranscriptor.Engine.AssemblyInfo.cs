@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OfflineTranscriptor.Engine")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1fdf50daad0047f15bfecb46d1c48b8c1b17c169")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a9b9ba827cee29b6720e4f9fb4dd11ba96a1feea")]
 [assembly: System.Reflection.AssemblyProductAttribute("OfflineTranscriptor.Engine")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OfflineTranscriptor.Engine")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
