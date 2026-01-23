@@ -1,0 +1,12 @@
+C:\Users\GNCCB Mullingar\Documents\GitHub\offlinetranslator\src\OfflineTranscriptor.Core\bin\Release\net8.0\OfflineTranscriptor.Core.deps.json
+C:\Users\GNCCB Mullingar\Documents\GitHub\offlinetranslator\src\OfflineTranscriptor.Core\bin\Release\net8.0\OfflineTranscriptor.Core.dll
+C:\Users\GNCCB Mullingar\Documents\GitHub\offlinetranslator\src\OfflineTranscriptor.Core\bin\Release\net8.0\OfflineTranscriptor.Core.pdb
+C:\Users\GNCCB Mullingar\Documents\GitHub\offlinetranslator\src\OfflineTranscriptor.Core\obj\Release\net8.0\OfflineTranscriptor.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GNCCB Mullingar\Documents\GitHub\offlinetranslator\src\OfflineTranscriptor.Core\obj\Release\net8.0\OfflineTranscriptor.Core.AssemblyInfoInputs.cache
+C:\Users\GNCCB Mullingar\Documents\GitHub\offlinetranslator\src\OfflineTranscriptor.Core\obj\Release\net8.0\OfflineTranscriptor.Core.AssemblyInfo.cs
+C:\Users\GNCCB Mullingar\Documents\GitHub\offlinetranslator\src\OfflineTranscriptor.Core\obj\Release\net8.0\OfflineTranscriptor.Core.csproj.CoreCompileInputs.cache
+C:\Users\GNCCB Mullingar\Documents\GitHub\offlinetranslator\src\OfflineTranscriptor.Core\obj\Release\net8.0\OfflineTranscriptor.Core.sourcelink.json
+C:\Users\GNCCB Mullingar\Documents\GitHub\offlinetranslator\src\OfflineTranscriptor.Core\obj\Release\net8.0\OfflineTranscriptor.Core.dll
+C:\Users\GNCCB Mullingar\Documents\GitHub\offlinetranslator\src\OfflineTranscriptor.Core\obj\Release\net8.0\refint\OfflineTranscriptor.Core.dll
+C:\Users\GNCCB Mullingar\Documents\GitHub\offlinetranslator\src\OfflineTranscriptor.Core\obj\Release\net8.0\OfflineTranscriptor.Core.pdb
+C:\Users\GNCCB Mullingar\Documents\GitHub\offlinetranslator\src\OfflineTranscriptor.Core\obj\Release\net8.0\ref\OfflineTranscriptor.Core.dll

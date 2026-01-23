@@ -1,0 +1,16 @@
+C:\Users\GNCCB Mullingar\Documents\GitHub\offlinetranslator\src\OfflineTranscriptor.Engine\bin\Release\net8.0\OfflineTranscriptor.Engine.deps.json
+C:\Users\GNCCB Mullingar\Documents\GitHub\offlinetranslator\src\OfflineTranscriptor.Engine\bin\Release\net8.0\OfflineTranscriptor.Engine.dll
+C:\Users\GNCCB Mullingar\Documents\GitHub\offlinetranslator\src\OfflineTranscriptor.Engine\bin\Release\net8.0\OfflineTranscriptor.Engine.pdb
+C:\Users\GNCCB Mullingar\Documents\GitHub\offlinetranslator\src\OfflineTranscriptor.Engine\bin\Release\net8.0\OfflineTranscriptor.Core.dll
+C:\Users\GNCCB Mullingar\Documents\GitHub\offlinetranslator\src\OfflineTranscriptor.Engine\bin\Release\net8.0\OfflineTranscriptor.Core.pdb
+C:\Users\GNCCB Mullingar\Documents\GitHub\offlinetranslator\src\OfflineTranscriptor.Engine\obj\Release\net8.0\OfflineTranscriptor.Engine.csproj.AssemblyReference.cache
+C:\Users\GNCCB Mullingar\Documents\GitHub\offlinetranslator\src\OfflineTranscriptor.Engine\obj\Release\net8.0\OfflineTranscriptor.Engine.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GNCCB Mullingar\Documents\GitHub\offlinetranslator\src\OfflineTranscriptor.Engine\obj\Release\net8.0\OfflineTranscriptor.Engine.AssemblyInfoInputs.cache
+C:\Users\GNCCB Mullingar\Documents\GitHub\offlinetranslator\src\OfflineTranscriptor.Engine\obj\Release\net8.0\OfflineTranscriptor.Engine.AssemblyInfo.cs
+C:\Users\GNCCB Mullingar\Documents\GitHub\offlinetranslator\src\OfflineTranscriptor.Engine\obj\Release\net8.0\OfflineTranscriptor.Engine.csproj.CoreCompileInputs.cache
+C:\Users\GNCCB Mullingar\Documents\GitHub\offlinetranslator\src\OfflineTranscriptor.Engine\obj\Release\net8.0\OfflineTranscriptor.Engine.sourcelink.json
+C:\Users\GNCCB Mullingar\Documents\GitHub\offlinetranslator\src\OfflineTranscriptor.Engine\obj\Release\net8.0\OfflineT.EF1B62E2.Up2Date
+C:\Users\GNCCB Mullingar\Documents\GitHub\offlinetranslator\src\OfflineTranscriptor.Engine\obj\Release\net8.0\OfflineTranscriptor.Engine.dll
+C:\Users\GNCCB Mullingar\Documents\GitHub\offlinetranslator\src\OfflineTranscriptor.Engine\obj\Release\net8.0\refint\OfflineTranscriptor.Engine.dll
+C:\Users\GNCCB Mullingar\Documents\GitHub\offlinetranslator\src\OfflineTranscriptor.Engine\obj\Release\net8.0\OfflineTranscriptor.Engine.pdb
+C:\Users\GNCCB Mullingar\Documents\GitHub\offlinetranslator\src\OfflineTranscriptor.Engine\obj\Release\net8.0\ref\OfflineTranscriptor.Engine.dll
