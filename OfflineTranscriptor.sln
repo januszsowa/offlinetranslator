@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OfflineTranscriptor.App", "src\OfflineTranscriptor.App\OfflineTranscriptor.App.csproj", "{C1D6B6CB-8A0E-4E9D-B6A2-9B6C9A3F6E01}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OfflineTranscriptor.Core", "src\OfflineTranscriptor.Core\OfflineTranscriptor.Core.csproj", "{29E2F0E5-DB46-4E27-A9DA-A0C8DD9A0B0C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OfflineTranscriptor.Engine", "src\OfflineTranscriptor.Engine\OfflineTranscriptor.Engine.csproj", "{D4E3EDB6-1A0C-4D6C-B1E8-CC4B7E0232A6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C1D6B6CB-8A0E-4E9D-B6A2-9B6C9A3F6E01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C1D6B6CB-8A0E-4E9D-B6A2-9B6C9A3F6E01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C1D6B6CB-8A0E-4E9D-B6A2-9B6C9A3F6E01}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C1D6B6CB-8A0E-4E9D-B6A2-9B6C9A3F6E01}.Release|Any CPU.Build.0 = Release|Any CPU
+		{29E2F0E5-DB46-4E27-A9DA-A0C8DD9A0B0C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{29E2F0E5-DB46-4E27-A9DA-A0C8DD9A0B0C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{29E2F0E5-DB46-4E27-A9DA-A0C8DD9A0B0C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{29E2F0E5-DB46-4E27-A9DA-A0C8DD9A0B0C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D4E3EDB6-1A0C-4D6C-B1E8-CC4B7E0232A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D4E3EDB6-1A0C-4D6C-B1E8-CC4B7E0232A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D4E3EDB6-1A0C-4D6C-B1E8-CC4B7E0232A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D4E3EDB6-1A0C-4D6C-B1E8-CC4B7E0232A6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
