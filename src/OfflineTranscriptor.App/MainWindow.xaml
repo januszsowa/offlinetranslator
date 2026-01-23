@@ -1,0 +1,66 @@
+<Window x:Class="OfflineTranscriptor.App.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="OfflineTranscriptor" Height="720" Width="1040" AllowDrop="True"
+        Drop="Window_OnDrop" DragOver="Window_OnDragOver">
+    <Grid Margin="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <StackPanel Orientation="Horizontal" Grid.Row="0" Margin="0,0,0,8">
+            <Button Content="Add Files" Width="110" Margin="0,0,8,0" Click="AddFiles_OnClick" />
+            <Button Content="Add Folder" Width="110" Margin="0,0,8,0" Click="AddFolder_OnClick" />
+            <Button Content="Start" Width="110" Margin="0,0,8,0" Click="Start_OnClick" />
+            <Button Content="Stop After Current" Width="160" Margin="0,0,8,0" Click="Stop_OnClick" />
+            <Button Content="Clear Completed" Width="150" Click="ClearCompleted_OnClick" />
+        </StackPanel>
+
+        <Border Grid.Row="1" BorderThickness="1" BorderBrush="#CCCCCC" Padding="8" Margin="0,0,0,8">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="2*" />
+                    <ColumnDefinition Width="2*" />
+                    <ColumnDefinition Width="2*" />
+                    <ColumnDefinition Width="2*" />
+                </Grid.ColumnDefinitions>
+                <StackPanel Grid.Column="0" Margin="0,0,12,0">
+                    <TextBlock Text="Original Language" FontWeight="SemiBold" />
+                    <TextBox x:Name="LanguageText" Text="auto" />
+                    <TextBlock Text="Auto or e.g. English, Japanese" FontSize="11" Foreground="#666" />
+                </StackPanel>
+                <StackPanel Grid.Column="1" Margin="0,0,12,0">
+                    <TextBlock Text="Model" FontWeight="SemiBold" />
+                    <TextBox x:Name="ModelText" Text="medium" />
+                    <TextBlock Text="Must exist in _models folder" FontSize="11" Foreground="#666" />
+                </StackPanel>
+                <StackPanel Grid.Column="2" Margin="0,0,12,0">
+                    <TextBlock Text="VAD Method" FontWeight="SemiBold" />
+                    <TextBox x:Name="VadText" Text="silero" />
+                    <CheckBox x:Name="VocalExtractionCheck" Content="Vocal extraction (MDX23)" IsChecked="True" />
+                </StackPanel>
+                <StackPanel Grid.Column="3">
+                    <TextBlock Text="Folder Scan" FontWeight="SemiBold" />
+                    <CheckBox x:Name="RecursiveCheck" Content="Recursive" IsChecked="True" />
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <ListView Grid.Row="2" x:Name="QueueList" ItemsSource="{Binding QueueItems}" Margin="0,0,0,8">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="Status" Width="120" DisplayMemberBinding="{Binding Status}" />
+                    <GridViewColumn Header="File" Width="420" DisplayMemberBinding="{Binding FileName}" />
+                    <GridViewColumn Header="Detected Language" Width="140" DisplayMemberBinding="{Binding DetectedLanguage}" />
+                    <GridViewColumn Header="Transcript" Width="280" DisplayMemberBinding="{Binding TranscriptPath}" />
+                    <GridViewColumn Header="Translation" Width="280" DisplayMemberBinding="{Binding TranslationPath}" />
+                </GridView>
+            </ListView.View>
+        </ListView>
+
+        <TextBlock Grid.Row="3" x:Name="StatusText" Text="Drop files or folders to begin." Foreground="#444" />
+    </Grid>
+</Window>

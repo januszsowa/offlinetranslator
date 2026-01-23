@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\OfflineTranscriptor.Core\OfflineTranscriptor.Core.csproj" />
+    <ProjectReference Include="..\OfflineTranscriptor.Engine\OfflineTranscriptor.Engine.csproj" />
+  </ItemGroup>
+</Project>
